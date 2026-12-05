@@ -261,8 +261,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://launchpad.net/lifeograph/trunk/3.1.4/+download/lifeograph-3.1.4.tar.xz",
-                    "sha256": "e20a602621bedb51e8013c4a308e105d4d85af24a7b5db3193ed8d284f44e061"
+                    "url": "https://launchpad.net/lifeograph/trunk/3.1.5/+download/lifeograph-3.1.5.tar.xz",
+                    "sha256": "a9b2d22e219438a6e0987a15c76a54dad4484dba03918393d06027ed85485afc"
                 }
             ]
         }
